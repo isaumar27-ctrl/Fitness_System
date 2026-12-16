@@ -1,0 +1,307 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sets the page background, text color, font and removes default margin */
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Styles the main header */
+header {
+    background-color: #163B65;
+    color: white;
+    padding: 12px 20px;
+}
+
+/* Adds space above the navigation menu */
+nav {
+    margin-top: 5px;
+}
+
+/* Styles navigation links */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+/* Changes navigation link color when hovered */
+nav a:hover {
+    color: #ff9800;
+}
+
+/* Adds spacing inside the main content area and sets minimum height */
+main {
+    padding: 30px;
+    min-height: 400px;
+}
+
+/* Styles headings inside the main content */
+main h2 {
+    color: #163B65;
+    margin-bottom: 20px;
+}
+
+/* Controls paragraph spacing and line height */
+main p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Styles the footer */
+footer {
+    background-color: #163B65;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Controls the header title appearance */
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* Styles buttons */
+button {
+    background-color: #ff9800;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Changes button color when hovered */
+button:hover {
+    background-color: #e68900;
+}
+
+/* Styles input fields, textareas and dropdowns */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Displays labels on separate lines and makes them bold */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Styles forms and limits their maximum width */
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 600px;
+}
+
+/* Sets table width and removes spaces between borders */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+/* Styles table headings and cells */
+th,
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Styles table heading cells */
+th {
+    background-color: #163B65;
+    color: white;
+}
+
+/* Styles the homepage hero section */
+.hero {
+    background-color: #163B65;
+    color: white;
+    padding: 40px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+/* Styles buttons inside the hero section */
+.hero-button {
+    display: inline-block;
+    background-color: #ff9800;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+/* Changes hero button color when hovered */
+.hero-button:hover {
+    background-color: #e68900;
+}
+
+/* Styles general homepage content sections */
+.content-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+/* Arranges each workout's contents vertically */
+.workout-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Controls workout images */
+.workout-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Styles primary action links */
+.btn-primary {
+    display: inline-block;
+    width: fit-content; /* Makes the button fit its text instead of stretching */
+    background-color: #163B65;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+/* Styles secondary action links */
+.btn-secondary {
+    display: inline-block;
+    background-color: #6c757d;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+/* Styles workout titles */
+.workout-card h3 {
+    color: #163B65;
+    font-size: 22px;
+    margin: 12px 0 8px;
+}
+
+/* Highlights workout prices */
+.workout-price {
+    color: #ff9800;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* Styles workout descriptions */
+.workout-description {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+/* Adds background, padding and rounded corners to media containers */
+.workout-image-card,
+.workout-video-card {
+    background-color: white;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+/* Selects images inside workout image containers and videos inside workout video containers */
+.workout-image-card img,
+.workout-video-card video {
+
+    width: 100%;          /* Makes the image and video fill their containers */
+
+    height: 200px;        /* Sets both image and video height to 200 pixels */
+
+    object-fit: cover;    /* Fills the area without distorting the image or video */
+
+    display: block;       /* Removes inline spacing below the media elements */
+
+    border-radius: 8px;   /* Rounds the four corners */
+}
+
+/* Arranges dashboard cards horizontally with wrapping */
+.dashboard-sections {
+
+    display: flex;        /* Arranges dashboard cards using Flexbox */
+
+    gap: 20px;             /* Adds 20px space between dashboard cards */
+
+    flex-wrap: wrap;      /* Moves cards to the next line when space runs out */
+}
+
+/* Styles individual dashboard cards */
+.dashboard-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    width: 250px;
+}
+
+/* Styles dashboard card headings */
+.dashboard-card h3 {
+    color: #163B65;
+    font-size: 20px;
+}
+
+/* Styles links inside dashboard cards */
+.dashboard-card a {
+    color: #ff9800;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Arranges workout image and video horizontally with space between them */
+.workout-media {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+/* Allows image and video containers to share available space equally */
+.workout-image-card,
+.workout-video-card {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Changes media arrangement to vertical on small screens */
+@media (max-width: 600px) {
+
+    .workout-media {
+        flex-direction: column;
+    }
+
+    /* Makes both media containers occupy the available width */
+    .workout-image-card,
+    .workout-video-card {
+        width: 100%;
+    }
+}
